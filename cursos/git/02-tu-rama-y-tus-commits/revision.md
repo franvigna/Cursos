@@ -12,7 +12,7 @@ prueba local antes de decidir.
 | Pedagogía + Consistencia | "untracked" y "ahead" sin glosario | Aplicado | untracked al glosario; los dos traducidos en pantalla |
 | Pedagogía | Regla práctica sin acción si estás en otra rama | Aplicado | Frase 12: "Si no es la tuya, git switch Develop-FV." |
 | Pedagogía | "guarda la foto" con artículo definido | Aplicado | "guarda una foto del proyecto" |
-| Pedagogía | Supuesto de ramas Develop-XX existentes sin confirmar (bloqueante) | Pendiente del usuario | Se pregunta al entregar; queda en Notas con el plan B verificable |
+| Pedagogía | Supuesto de ramas Develop-XX existentes sin confirmar (bloqueante) | Resuelto | El usuario confirmó que las crea el líder técnico: el guion queda como está |
 | Técnica | `--guess` necesita que `origin/Develop-FV` ya esté en tu repo local | Aplicado | Nota: si la rama se crea después del clone, `git fetch` antes |
 | Técnica | `git branch -r` del sandbox no tenía dev, test, prod | Aplicado | `_base.sh` crea dev, test y prod; log regenerado |
 | Técnica | Prompt antes del switch | Aplicado | `web (main) $` |

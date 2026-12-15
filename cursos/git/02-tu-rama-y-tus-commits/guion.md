@@ -51,11 +51,9 @@ Prompt de la terminal: `web (main) $` hasta el switch; `web (Develop-FV) $` desp
 
 ## Notas
 
-- **Supuesto a confirmar con el usuario:** que las ramas `Develop-XX` ya existen en el remoto cuando clonás (las crea
-  el líder técnico). Si la rama se crea después del clone, `git switch Develop-FV` da
-  `fatal: invalid reference: Develop-FV` hasta hacer `git fetch`. Si cada uno la crea, la frase 5 cambia a
-  `git switch -c Develop-FV` y el primer push es `git push -u origin Develop-FV` (fuente: C, git-push `-u`); hay que
-  reverificar.
+- **Confirmado por el usuario (2026-12-15):** las ramas `Develop-XX` ya existen en el remoto; las crea el líder
+  técnico. Si la rama se crea después de que clonaste, `git switch Develop-FV` da `fatal: invalid reference` hasta
+  hacer `git fetch` (probado por el revisor técnico): eso lo resuelve el líder al dar de alta a cada persona.
 - `git branch -r` muestra `main`, `integraciones`, `dev`, `test` y `prod`, como en el repo del equipo (a confirmar
   que el repo real tiene `main` y cuál es la rama por defecto).
 - El `git status` de la frase 11 es el de la sección "Subir" del log (después del push).

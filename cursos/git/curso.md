@@ -16,7 +16,7 @@ Develop-MP ──┤
                           (líder técnico)   (ramas protegidas: no se hace push directo)
 ```
 
-- Cada persona tiene su rama `Develop-<iniciales>` (ej. `Develop-FV`) y trabaja solo ahí.
+- Cada persona tiene su rama `Develop-<iniciales>` (ej. `Develop-FV`), que crea el líder técnico, y trabaja solo ahí.
 - Para juntar trabajo con un compañero: `git pull origin Develop-MP` parado en tu rama, y `git push`.
 - Para integrar: pull request de tu rama a `integraciones`. El líder técnico lo revisa y hace los pasajes a `dev`,
   `test` y `prod`. Esas ramas están protegidas.
