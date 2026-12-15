@@ -1,0 +1,26 @@
+{
+  "_firma": "69534dcb95d8",
+  "C01": {
+    "ok": true,
+    "frames": [
+      40,
+      160,
+      300,
+      370,
+      405,
+      500,
+      560,
+      714
+    ],
+    "nota": "Demo: revisados desktop y mobile. Corregido: hueco de Repos sin remoto, rotulos de flechas pisados por la punta."
+  },
+  "C02": {
+    "ok": true,
+    "frames": [
+      405,
+      560,
+      714
+    ],
+    "nota": "Mobile: terminal 30px y grafo legibles; rotulos de Repos (~20px) en el limite, mirarlos en cada capitulo."
+  }
+}

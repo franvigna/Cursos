@@ -1,0 +1,52 @@
+[
+ {
+  "seccion": "Clonar",
+  "cmd": "git clone https://github.com/equipo/web.git",
+  "salida": [
+   "Cloning into 'web'...",
+   "warning: You appear to have cloned an empty repository."
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Primer commit",
+  "cmd": "git status --short",
+  "salida": [
+   "?? index.html"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Primer commit",
+  "cmd": "git add index.html",
+  "salida": [],
+  "rc": 0
+ },
+ {
+  "seccion": "Primer commit",
+  "cmd": "git commit -m \"Agrega la portada\"",
+  "salida": [
+   "[main (root-commit) 49717a6] Agrega la portada",
+   " 1 file changed, 1 insertion(+)",
+   " create mode 100644 index.html"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Primer commit",
+  "cmd": "git push origin main",
+  "salida": [
+   "To https://github.com/equipo/web.git",
+   " * [new branch]      main -> main"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Primer commit",
+  "cmd": "git log --oneline",
+  "salida": [
+   "49717a6 Agrega la portada"
+  ],
+  "rc": 0
+ }
+]

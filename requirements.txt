@@ -1,0 +1,6 @@
+# Audio: transcripción (Whisper local), cortes y síntesis de SFX. Ver docs/audio.md.
+numpy
+soundfile
+faster-whisper
+# ffmpeg empaquetado: los scripts lo usan si no hay ffmpeg en el PATH (scripts/audio/_ffmpeg.py).
+imageio-ffmpeg

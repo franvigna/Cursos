@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+.venv/
+__pycache__/
+
+# Modelos y cachés (se re-descargan solos)
+.cache/
+*.onnx
+*.bin
+
+# Grabaciones y salidas pesadas
+cursos/*/*/output/*.mp4
+cursos/*/*/output/stills/
+cursos/*/*/audio/*.wav
+!cursos/_demo/*/audio/*.wav
+
+# Repos temporales de verificación
+.verificacion/
+
+# Sistema
+.DS_Store
+*.log
+!cursos/**/verificacion.log

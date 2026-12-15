@@ -1,0 +1,31 @@
+{
+  "name": "cursos",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio scripts/render/index.ts",
+    "render": "node scripts/render/render.mjs",
+    "stills": "node scripts/render/stills.mjs",
+    "eventos": "node scripts/render/eventos.mjs",
+    "validar": "node scripts/validar/validar.mjs",
+    "criterios": "node scripts/validar/criterios.mjs",
+    "verificar": "node scripts/verificar.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.250",
+    "@remotion/cli": "4.0.250",
+    "@remotion/google-fonts": "4.0.250",
+    "@remotion/renderer": "4.0.250",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.250"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "esbuild": "0.24.0",
+    "typescript": "^5.6.3"
+  }
+}

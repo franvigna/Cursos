@@ -1,0 +1,19 @@
+# verificacion 01-demo · git version 2.53.0.windows.2
+## Clonar
+$ git clone https://github.com/equipo/web.git
+Cloning into 'web'...
+warning: You appear to have cloned an empty repository.
+## Primer commit
+$ git status --short
+?? index.html
+$ git add index.html
+$ git commit -m "Agrega la portada"
+[main (root-commit) 49717a6] Agrega la portada
+ 1 file changed, 1 insertion(+)
+ create mode 100644 index.html
+$ git push origin main
+To https://github.com/equipo/web.git
+ * [new branch]      main -> main
+$ git log --oneline
+49717a6 Agrega la portada
+# fin
