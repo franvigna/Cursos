@@ -1,0 +1,43 @@
+# verificacion 03-traer-cambios · git version 2.53.0.windows.2
+## Traer la rama de un compañero
+$ git pull origin Develop-MP
+From https://github.com/equipo/web
+ * branch            Develop-MP -> FETCH_HEAD
+   e5fa6aa..27654a5  Develop-MP -> origin/Develop-MP
+Merge made by the 'ort' strategy.
+ pie.html | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 pie.html
+$ git log --oneline -4
+1a868ed Merge branch 'Develop-MP' of https://github.com/equipo/web into Develop-FV
+27654a5 Agrega el pie de página
+507da5d Agrega la página de contacto
+e5fa6aa Primera versión del sitio
+$ git push
+To https://github.com/equipo/web.git
+   507da5d..1a868ed  Develop-FV -> Develop-FV
+## Push rechazado
+$ git add pie.html
+$ git commit -m "Agrega el año al pie"
+[Develop-FV 3787759] Agrega el año al pie
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git push
+To https://github.com/equipo/web.git
+ ! [rejected]        Develop-FV -> Develop-FV (fetch first)
+error: failed to push some refs to 'https://github.com/equipo/web.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[exit 1]
+$ git pull
+From https://github.com/equipo/web
+   1a868ed..78cc30b  Develop-FV -> origin/Develop-FV
+Merge made by the 'ort' strategy.
+ contacto.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+$ git push
+To https://github.com/equipo/web.git
+   78cc30b..eaf6361  Develop-FV -> Develop-FV
+# fin

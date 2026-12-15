@@ -1,0 +1,102 @@
+[
+ {
+  "seccion": "Tu rama ya está en el remoto",
+  "cmd": "git branch -r",
+  "salida": [
+   "  origin/Develop-FV",
+   "  origin/Develop-MP",
+   "  origin/HEAD -> origin/main",
+   "  origin/dev",
+   "  origin/integraciones",
+   "  origin/main",
+   "  origin/prod",
+   "  origin/test"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Tu rama ya está en el remoto",
+  "cmd": "git switch Develop-FV",
+  "salida": [
+   "Switched to a new branch 'Develop-FV'",
+   "branch 'Develop-FV' set up to track 'origin/Develop-FV'."
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Guardar un cambio",
+  "cmd": "git status",
+  "salida": [
+   "On branch Develop-FV",
+   "Your branch is up to date with 'origin/Develop-FV'.",
+   "",
+   "Untracked files:",
+   "  (use \"git add <file>...\" to include in what will be committed)",
+   "\tcontacto.html",
+   "",
+   "nothing added to commit but untracked files present (use \"git add\" to track)"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Guardar un cambio",
+  "cmd": "git add contacto.html",
+  "salida": [],
+  "rc": 0
+ },
+ {
+  "seccion": "Guardar un cambio",
+  "cmd": "git status",
+  "salida": [
+   "On branch Develop-FV",
+   "Your branch is up to date with 'origin/Develop-FV'.",
+   "",
+   "Changes to be committed:",
+   "  (use \"git restore --staged <file>...\" to unstage)",
+   "\tnew file:   contacto.html"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Guardar un cambio",
+  "cmd": "git commit -m \"Agrega la página de contacto\"",
+  "salida": [
+   "[Develop-FV 507da5d] Agrega la página de contacto",
+   " 1 file changed, 1 insertion(+)",
+   " create mode 100644 contacto.html"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Guardar un cambio",
+  "cmd": "git status",
+  "salida": [
+   "On branch Develop-FV",
+   "Your branch is ahead of 'origin/Develop-FV' by 1 commit.",
+   "  (use \"git push\" to publish your local commits)",
+   "",
+   "nothing to commit, working tree clean"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Subir",
+  "cmd": "git push",
+  "salida": [
+   "To https://github.com/equipo/web.git",
+   "   e5fa6aa..507da5d  Develop-FV -> Develop-FV"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Subir",
+  "cmd": "git status",
+  "salida": [
+   "On branch Develop-FV",
+   "Your branch is up to date with 'origin/Develop-FV'.",
+   "",
+   "nothing to commit, working tree clean"
+  ],
+  "rc": 0
+ }
+]

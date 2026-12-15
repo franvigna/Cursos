@@ -1,0 +1,53 @@
+# verificacion 02-tu-rama-y-tus-commits · git version 2.53.0.windows.2
+## Tu rama ya está en el remoto
+$ git branch -r
+  origin/Develop-FV
+  origin/Develop-MP
+  origin/HEAD -> origin/main
+  origin/dev
+  origin/integraciones
+  origin/main
+  origin/prod
+  origin/test
+$ git switch Develop-FV
+Switched to a new branch 'Develop-FV'
+branch 'Develop-FV' set up to track 'origin/Develop-FV'.
+## Guardar un cambio
+$ git status
+On branch Develop-FV
+Your branch is up to date with 'origin/Develop-FV'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	contacto.html
+
+nothing added to commit but untracked files present (use "git add" to track)
+$ git add contacto.html
+$ git status
+On branch Develop-FV
+Your branch is up to date with 'origin/Develop-FV'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   contacto.html
+
+$ git commit -m "Agrega la página de contacto"
+[Develop-FV 507da5d] Agrega la página de contacto
+ 1 file changed, 1 insertion(+)
+ create mode 100644 contacto.html
+$ git status
+On branch Develop-FV
+Your branch is ahead of 'origin/Develop-FV' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+## Subir
+$ git push
+To https://github.com/equipo/web.git
+   e5fa6aa..507da5d  Develop-FV -> Develop-FV
+$ git status
+On branch Develop-FV
+Your branch is up to date with 'origin/Develop-FV'.
+
+nothing to commit, working tree clean
+# fin

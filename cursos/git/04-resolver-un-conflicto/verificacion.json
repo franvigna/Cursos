@@ -1,0 +1,107 @@
+[
+ {
+  "seccion": "Aparece el conflicto",
+  "cmd": "git pull origin Develop-MP",
+  "salida": [
+   "From https://github.com/equipo/web",
+   " * branch            Develop-MP -> FETCH_HEAD",
+   "Auto-merging index.html",
+   "CONFLICT (content): Merge conflict in index.html",
+   "Automatic merge failed; fix conflicts and then commit the result."
+  ],
+  "rc": 1
+ },
+ {
+  "seccion": "Aparece el conflicto",
+  "cmd": "git status",
+  "salida": [
+   "On branch Develop-FV",
+   "Your branch is up to date with 'origin/Develop-FV'.",
+   "",
+   "You have unmerged paths.",
+   "  (fix conflicts and run \"git commit\")",
+   "  (use \"git merge --abort\" to abort the merge)",
+   "",
+   "Unmerged paths:",
+   "  (use \"git add <file>...\" to mark resolution)",
+   "\tboth modified:   index.html",
+   "",
+   "no changes added to commit (use \"git add\" and/or \"git commit -a\")"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Aparece el conflicto",
+  "cmd": "cat index.html",
+  "salida": [
+   "<<<<<<< HEAD",
+   "<h1>Equipo Web · Inicio</h1>",
+   "=======",
+   "<h1>Bienvenidos al equipo</h1>",
+   ">>>>>>> f1ac4639fae8588215f85faeba9160c5684f0a7e",
+   "<p>Sitio del equipo.</p>"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Salida de emergencia",
+  "cmd": "git merge --abort",
+  "salida": [],
+  "rc": 0
+ },
+ {
+  "seccion": "Salida de emergencia",
+  "cmd": "git status",
+  "salida": [
+   "On branch Develop-FV",
+   "Your branch is up to date with 'origin/Develop-FV'.",
+   "",
+   "nothing to commit, working tree clean"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Resolver",
+  "cmd": "git pull origin Develop-MP",
+  "salida": [
+   "From https://github.com/equipo/web",
+   " * branch            Develop-MP -> FETCH_HEAD",
+   "Auto-merging index.html",
+   "CONFLICT (content): Merge conflict in index.html",
+   "Automatic merge failed; fix conflicts and then commit the result."
+  ],
+  "rc": 1
+ },
+ {
+  "seccion": "Resolver",
+  "cmd": "cat index.html",
+  "salida": [
+   "<h1>Bienvenidos al equipo</h1>",
+   "<p>Sitio del equipo.</p>"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Resolver",
+  "cmd": "git add index.html",
+  "salida": [],
+  "rc": 0
+ },
+ {
+  "seccion": "Resolver",
+  "cmd": "git commit -m \"Resuelve conflicto con Develop-MP\"",
+  "salida": [
+   "[Develop-FV f2acf8d] Resuelve conflicto con Develop-MP"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Resolver",
+  "cmd": "git push",
+  "salida": [
+   "To https://github.com/equipo/web.git",
+   "   c8b6e9e..f2acf8d  Develop-FV -> Develop-FV"
+  ],
+  "rc": 0
+ }
+]

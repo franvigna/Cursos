@@ -1,0 +1,60 @@
+[
+ {
+  "seccion": "Configurar Git una vez",
+  "cmd": "git config --global user.name \"Facundo Vera\"",
+  "salida": [],
+  "rc": 0
+ },
+ {
+  "seccion": "Configurar Git una vez",
+  "cmd": "git config --global user.email facundo.vera@equipo.dev",
+  "salida": [],
+  "rc": 0
+ },
+ {
+  "seccion": "Configurar Git una vez",
+  "cmd": "git config --global pull.rebase false",
+  "salida": [],
+  "rc": 0
+ },
+ {
+  "seccion": "Clonar",
+  "cmd": "git clone https://github.com/equipo/web.git",
+  "salida": [
+   "Cloning into 'web'..."
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Clonar",
+  "cmd": "git status",
+  "salida": [
+   "fatal: not a git repository (or any of the parent directories): .git"
+  ],
+  "rc": 128
+ },
+ {
+  "seccion": "Clonar",
+  "cmd": "cd web",
+  "salida": [],
+  "rc": 0
+ },
+ {
+  "seccion": "Clonar",
+  "cmd": "git remote -v",
+  "salida": [
+   "origin\thttps://github.com/equipo/web.git (fetch)",
+   "origin\thttps://github.com/equipo/web.git (push)"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Clonar",
+  "cmd": "ls",
+  "salida": [
+   "README.md",
+   "index.html"
+  ],
+  "rc": 0
+ }
+]

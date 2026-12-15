@@ -1,0 +1,31 @@
+# verificacion 05-pull-request-a-integraciones · git version 2.53.0.windows.2
+## Tu rama, arriba y al día
+$ git commit -m "Agrega el formulario de contacto"
+[Develop-FV b55e18e] Agrega el formulario de contacto
+ 1 file changed, 1 insertion(+)
+ create mode 100644 formulario.html
+$ git push
+To https://github.com/equipo/web.git
+   e5fa6aa..b55e18e  Develop-FV -> Develop-FV
+$ git status
+On branch Develop-FV
+Your branch is up to date with 'origin/Develop-FV'.
+
+nothing to commit, working tree clean
+## Después del merge
+$ git pull origin integraciones
+From https://github.com/equipo/web
+ * branch            integraciones -> FETCH_HEAD
+   e5fa6aa..91c4a8e  integraciones -> origin/integraciones
+Updating b55e18e..91c4a8e
+Fast-forward
+ servicios.html | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 servicios.html
+$ git log --oneline -5
+91c4a8e Integra Develop-FV (pull request 2)
+358eaf4 Integra Develop-MP (pull request 1)
+b55e18e Agrega el formulario de contacto
+a3e656b Agrega la página de servicios
+e5fa6aa Primera versión del sitio
+# fin

@@ -23,6 +23,8 @@ resumen con los comandos al final.
 - Sin muletillas de redes ("no te lo pierdas", "quedate hasta el final"), sin chistes, sin exageraciones.
 - Términos técnicos en inglés y como están en el glosario del curso: "branch", "merge", "pull request". Los comandos
   se dicen como se escriben: "git pull origin main". Si un término no está en el glosario, se agrega primero.
+- Los flags se escriben en la voz como se dicen: cortos con "guion" y la letra ("git remote guion v"), largos solo por
+  el nombre ("git merge abort", "git log oneline"). La terminal los muestra como se tipean.
 - Unas 2,7 palabras por segundo para estimar la duración. Escribir con margen; la grabación manda.
 - Cada afirmación tiene fuente en `investigacion/`. Si es una convención del equipo (no de Git), decirlo así:
   "en el equipo hacemos...".
@@ -41,7 +43,12 @@ Si una frase no dispara nada visible, se recorta o se le busca imagen.
 
 - Muestra solo bloques de `verificacion.json`: comando tipeado y su salida real. Si la salida es larga, se muestra un
   tramo (`lineas: [desde, hasta]`), nunca se reescribe.
-- Un comando por frase como máximo. El comando entra cuando la voz lo nombra (evento anclado a esa palabra).
+- Un comando por frase. Si una frase nombra dos (por ejemplo "git commit cierra el merge, y git push lo sube"), cada
+  uno entra anclado a su propia palabra, nunca juntos.
+- El orden de la terminal es el de la terminal real: si un comando abre algo en el medio (el editor del merge), la
+  salida se parte en tramos (`lineas`) y lo que se abre va entre los tramos.
+- Si el video vuelve a un estado anterior (por ejemplo, el conflicto para mostrar `git merge --abort`), se marca con
+  una tarjeta y una terminal nueva: sin sonido no tiene que parecer un error.
 - El prompt dice dónde se está parado: `web (main) $` cuando importa la rama.
 
 ## Conexión entre capítulos

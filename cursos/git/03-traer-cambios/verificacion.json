@@ -1,0 +1,87 @@
+[
+ {
+  "seccion": "Traer la rama de un compañero",
+  "cmd": "git pull origin Develop-MP",
+  "salida": [
+   "From https://github.com/equipo/web",
+   " * branch            Develop-MP -> FETCH_HEAD",
+   "   e5fa6aa..27654a5  Develop-MP -> origin/Develop-MP",
+   "Merge made by the 'ort' strategy.",
+   " pie.html | 1 +",
+   " 1 file changed, 1 insertion(+)",
+   " create mode 100644 pie.html"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Traer la rama de un compañero",
+  "cmd": "git log --oneline -4",
+  "salida": [
+   "1a868ed Merge branch 'Develop-MP' of https://github.com/equipo/web into Develop-FV",
+   "27654a5 Agrega el pie de página",
+   "507da5d Agrega la página de contacto",
+   "e5fa6aa Primera versión del sitio"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Traer la rama de un compañero",
+  "cmd": "git push",
+  "salida": [
+   "To https://github.com/equipo/web.git",
+   "   507da5d..1a868ed  Develop-FV -> Develop-FV"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Push rechazado",
+  "cmd": "git add pie.html",
+  "salida": [],
+  "rc": 0
+ },
+ {
+  "seccion": "Push rechazado",
+  "cmd": "git commit -m \"Agrega el año al pie\"",
+  "salida": [
+   "[Develop-FV 3787759] Agrega el año al pie",
+   " 1 file changed, 1 insertion(+), 1 deletion(-)"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Push rechazado",
+  "cmd": "git push",
+  "salida": [
+   "To https://github.com/equipo/web.git",
+   " ! [rejected]        Develop-FV -> Develop-FV (fetch first)",
+   "error: failed to push some refs to 'https://github.com/equipo/web.git'",
+   "hint: Updates were rejected because the remote contains work that you do not",
+   "hint: have locally. This is usually caused by another repository pushing to",
+   "hint: the same ref. If you want to integrate the remote changes, use",
+   "hint: 'git pull' before pushing again.",
+   "hint: See the 'Note about fast-forwards' in 'git push --help' for details."
+  ],
+  "rc": 1
+ },
+ {
+  "seccion": "Push rechazado",
+  "cmd": "git pull",
+  "salida": [
+   "From https://github.com/equipo/web",
+   "   1a868ed..78cc30b  Develop-FV -> origin/Develop-FV",
+   "Merge made by the 'ort' strategy.",
+   " contacto.html | 2 +-",
+   " 1 file changed, 1 insertion(+), 1 deletion(-)"
+  ],
+  "rc": 0
+ },
+ {
+  "seccion": "Push rechazado",
+  "cmd": "git push",
+  "salida": [
+   "To https://github.com/equipo/web.git",
+   "   78cc30b..eaf6361  Develop-FV -> Develop-FV"
+  ],
+  "rc": 0
+ }
+]

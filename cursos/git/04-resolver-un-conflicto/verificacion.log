@@ -1,0 +1,54 @@
+# verificacion 04-resolver-un-conflicto · git version 2.53.0.windows.2
+## Aparece el conflicto
+$ git pull origin Develop-MP
+From https://github.com/equipo/web
+ * branch            Develop-MP -> FETCH_HEAD
+Auto-merging index.html
+CONFLICT (content): Merge conflict in index.html
+Automatic merge failed; fix conflicts and then commit the result.
+[exit 1]
+$ git status
+On branch Develop-FV
+Your branch is up to date with 'origin/Develop-FV'.
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   index.html
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ cat index.html
+<<<<<<< HEAD
+<h1>Equipo Web · Inicio</h1>
+=======
+<h1>Bienvenidos al equipo</h1>
+>>>>>>> f1ac4639fae8588215f85faeba9160c5684f0a7e
+<p>Sitio del equipo.</p>
+## Salida de emergencia
+$ git merge --abort
+$ git status
+On branch Develop-FV
+Your branch is up to date with 'origin/Develop-FV'.
+
+nothing to commit, working tree clean
+## Resolver
+$ git pull origin Develop-MP
+From https://github.com/equipo/web
+ * branch            Develop-MP -> FETCH_HEAD
+Auto-merging index.html
+CONFLICT (content): Merge conflict in index.html
+Automatic merge failed; fix conflicts and then commit the result.
+[exit 1]
+$ cat index.html
+<h1>Bienvenidos al equipo</h1>
+<p>Sitio del equipo.</p>
+$ git add index.html
+$ git commit -m "Resuelve conflicto con Develop-MP"
+[Develop-FV f2acf8d] Resuelve conflicto con Develop-MP
+$ git push
+To https://github.com/equipo/web.git
+   c8b6e9e..f2acf8d  Develop-FV -> Develop-FV
+# fin

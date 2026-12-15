@@ -9,7 +9,7 @@ Animación por código con [Remotion](https://www.remotion.dev/). Ver `CLAUDE.md
 
 | Curso | Estado |
 |---|---|
-| [Git y GitHub para el equipo](cursos/git/curso.md) | temario propuesto |
+| [Git y GitHub para el equipo](cursos/git/curso.md) | 5 capítulos con guion, listos para grabar |
 
 ## Quickstart
 
